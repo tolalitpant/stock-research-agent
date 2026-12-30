@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn
+yfinance>=0.2.54
+requests
+google-genai>=1.0
+python-dotenv
+tzdata

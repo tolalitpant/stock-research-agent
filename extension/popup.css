@@ -1,0 +1,6 @@
+body { width: 420px; font: 13px sans-serif; margin: 10px; }
+textarea { width: 100%; box-sizing: border-box; }
+button { margin: 4px 4px 8px 0; }
+pre { white-space: pre-wrap; word-break: break-word; background: #f4f4f4; padding: 6px;
+      max-height: 120px; overflow: auto; }
+.answer { white-space: pre-wrap; }
